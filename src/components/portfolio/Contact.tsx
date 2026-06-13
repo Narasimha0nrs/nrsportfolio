@@ -18,27 +18,27 @@ export function Contact() {
         <div className="space-y-4">
           <div className="glass rounded-2xl p-6">
             <div className="font-mono text-xs uppercase tracking-wider text-cyan mb-2">Email</div>
-            <a href="mailto:tsln.vlsi@example.com" className="font-display text-lg hover:text-primary transition">
-              tsln.vlsi@example.com
+            <a href="mailto:narasimhathanneru5@gmail.com" className="font-display text-lg hover:text-primary transition break-all">
+              narasimhathanneru5@gmail.com
             </a>
           </div>
           <div className="glass rounded-2xl p-6">
             <div className="font-mono text-xs uppercase tracking-wider text-cyan mb-2">LinkedIn</div>
-            <a href="#" className="font-display text-lg hover:text-primary transition">
+            <a href="https://www.linkedin.com/in/thanneru-sri-lakshmi-narasimha-972bb5244" target="_blank" rel="noreferrer" className="font-display text-lg hover:text-primary transition break-all">
               /in/thanneru-sri-lakshmi-narasimha
             </a>
           </div>
           <div className="glass rounded-2xl p-6">
             <div className="font-mono text-xs uppercase tracking-wider text-cyan mb-2">GitHub</div>
-            <a href="#" className="font-display text-lg hover:text-primary transition">
-              github.com/tsln-vlsi
+            <a href="https://github.com/Narasimha0nrs" target="_blank" rel="noreferrer" className="font-display text-lg hover:text-primary transition">
+              github.com/Narasimha0nrs
             </a>
           </div>
           <div className="glass rounded-2xl p-6">
             <div className="font-mono text-xs uppercase tracking-wider text-cyan mb-2">Status</div>
             <div className="flex items-center gap-2 text-foreground">
               <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse-glow" />
-              Available for full-time roles · 2026
+              Available for full-time roles · 2027
             </div>
           </div>
         </div>
@@ -75,7 +75,7 @@ export function Contact() {
                 {sent ? "Signal Received ✓" : "Transmit Message"}
               </button>
               <a
-                href="mailto:tsln.vlsi@example.com"
+                href="mailto:narasimhathanneru5@gmail.com"
                 className="inline-flex items-center gap-2 rounded-md border border-primary/40 bg-primary/5 px-6 py-3 text-sm font-semibold uppercase tracking-wider text-primary hover:bg-primary/15 transition"
               >
                 Hire Me

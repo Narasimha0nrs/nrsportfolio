@@ -2,8 +2,8 @@ import { Section } from "./Section";
 
 const stats = [
   { label: "Fresher", sub: "Core Silicon Domain" },
-  { label: "B.Tech CSE", sub: "AI & Machine Learning" },
-  { label: "Class of 2026", sub: "Graduation Year" },
+  { label: "B.Tech ECE", sub: "Electronics & Communication" },
+  { label: "Class of 2027", sub: "Graduation Year" },
   { label: "Fast Learner", sub: "Adaptive to complex EDAs" },
   { label: "Team Player", sub: "Cross-functional collab" },
 ];

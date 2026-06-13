@@ -2,10 +2,10 @@ import { Section } from "./Section";
 
 const timeline = [
   {
-    year: "2026",
-    title: "B.Tech — Computer Science Engineering",
-    sub: "Specialization in Artificial Intelligence & Machine Learning",
-    detail: "Graduating with a focus on hardware-aware ML, digital systems, and computer architecture.",
+    year: "2027",
+    title: "B.Tech — Electronics & Communication Engineering",
+    sub: "PBR Visvodaya Institute of Technology & Science",
+    detail: "Pursuing core ECE with focus on VLSI design, digital systems, signal processing, and computer architecture.",
   },
   {
     year: "2024",
@@ -14,7 +14,7 @@ const timeline = [
     detail: "Deep work on Verilog/SystemVerilog, simulator flows, and synthesis fundamentals.",
   },
   {
-    year: "2022",
+    year: "2023",
     title: "Higher Secondary — MPC",
     sub: "Mathematics · Physics · Chemistry",
     detail: "Foundations in signals, electronics, and engineering mathematics.",
