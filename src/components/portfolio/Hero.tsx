@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import narasimhaAsset from "@/assets/narasimha.jpg.asset.json";
+
 
 const ROLES = [
   "RTL Design Engineer",
@@ -130,35 +132,28 @@ export function Hero() {
           </div>
         </div>
 
-        {/* chip visual */}
+        {/* portrait */}
         <div className="relative hidden lg:flex items-center justify-center">
           <div className="relative animate-float">
-            <div className="absolute -inset-10 rounded-full bg-primary/20 blur-3xl" />
-            <div className="relative h-80 w-80 rounded-3xl glass glow-border p-6 grid place-items-center">
-              <svg viewBox="0 0 200 200" className="w-full h-full">
-                <defs>
-                  <linearGradient id="chip" x1="0" x2="1" y1="0" y2="1">
-                    <stop offset="0%" stopColor="oklch(0.72 0.20 240)" />
-                    <stop offset="100%" stopColor="oklch(0.82 0.18 200)" />
-                  </linearGradient>
-                </defs>
-                {/* pins */}
-                {Array.from({ length: 8 }).map((_, i) => (
-                  <g key={`t${i}`}>
-                    <rect x={40 + i * 16} y={20} width="6" height="14" fill="url(#chip)" opacity="0.8" />
-                    <rect x={40 + i * 16} y={166} width="6" height="14" fill="url(#chip)" opacity="0.8" />
-                    <rect x={20} y={40 + i * 16} width="14" height="6" fill="url(#chip)" opacity="0.8" />
-                    <rect x={166} y={40 + i * 16} width="14" height="6" fill="url(#chip)" opacity="0.8" />
-                  </g>
-                ))}
-                <rect x="40" y="40" width="120" height="120" rx="10" fill="oklch(0.15 0.04 260)" stroke="url(#chip)" strokeWidth="2" />
-                <rect x="60" y="60" width="80" height="80" rx="6" fill="none" stroke="url(#chip)" strokeWidth="1" opacity="0.6" />
-                <text x="100" y="105" textAnchor="middle" fontFamily="Orbitron" fontWeight="900" fontSize="20" fill="url(#chip)">VLSI</text>
-                <text x="100" y="125" textAnchor="middle" fontFamily="JetBrains Mono" fontSize="8" fill="oklch(0.82 0.18 200)">v.2026</text>
-              </svg>
-            </div>
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 font-mono text-xs uppercase tracking-widest text-muted-foreground">
-              SoC · Node 5nm
+            <div className="absolute -inset-10 rounded-full bg-primary/30 blur-3xl" />
+            {/* rotating conic ring */}
+            <div className="absolute -inset-2 rounded-3xl opacity-70" style={{ background: "conic-gradient(from 0deg, oklch(0.72 0.20 240), oklch(0.82 0.18 200), transparent, oklch(0.72 0.20 240))", filter: "blur(8px)" }} />
+            <div className="relative h-[26rem] w-80 rounded-3xl glass glow-border overflow-hidden">
+              <img
+                src={narasimhaAsset.url}
+                alt="Thanneru Sri Lakshmi Narasimha — VLSI Engineer portrait"
+                className="h-full w-full object-cover"
+                loading="eager"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-grid-sm opacity-10 pointer-events-none" />
+              <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-cyan">
+                <span>// TSLN.v2027</span>
+                <span className="flex items-center gap-1.5">
+                  <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
+                  Live
+                </span>
+              </div>
             </div>
           </div>
         </div>
